@@ -293,6 +293,34 @@ namespace SilkAndSong.Helpers.GetLevel
             { "Lace", new EnemyData(EnemyData.EnemyType.Boss, EnemyData.EnemyLevel.Act1) },
             { "Silk Boss", new EnemyData(EnemyData.EnemyType.Boss, EnemyData.EnemyLevel.Act2) },
             { "Lost Lace", new EnemyData(EnemyData.EnemyType.Boss, EnemyData.EnemyLevel.Act3) },
+            { "Squid", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) }, // Sea of Sorrow treated as Act 2
+            { "Prawn", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Saltspore", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Gull Small", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Gull Mid", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Gull Boss", new EnemyData(EnemyData.EnemyType.Boss, EnemyData.EnemyLevel.Act2) },
+            { "Clam Air", new EnemyData(EnemyData.EnemyType.None, EnemyData.EnemyLevel.Act2) }, // No threat
+            { "Clam Goomba", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Flying Reelbug", new EnemyData(EnemyData.EnemyType.None, EnemyData.EnemyLevel.Act2) }, // No threat
+            { "Catcher", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Catcher Long", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Catcher Fly", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Pirate Hookshot", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Pirate Hookfly", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Pirate Fly", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Pirate Cannonball", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Pirate Crab", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Pirate Huge", new EnemyData(EnemyData.EnemyType.Miniboss, EnemyData.EnemyLevel.Act2) },
+            { "Pirate Boss", new EnemyData(EnemyData.EnemyType.Boss, EnemyData.EnemyLevel.Act2) },
+            { "Prawn Kelp", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Jelly Tiny", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Jelly Giant", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Pirate Boss Kelp", new EnemyData(EnemyData.EnemyType.Boss, EnemyData.EnemyLevel.Act2) },
+            { "Woodtock Small", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Woodtock Large", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Squid Blueblood", new EnemyData(EnemyData.EnemyType.Enemy, EnemyData.EnemyLevel.Act2) },
+            { "Blueblood Whale", new EnemyData(EnemyData.EnemyType.Boss, EnemyData.EnemyLevel.Act2) },
+            { "Blueblood Angel", new EnemyData(EnemyData.EnemyType.Boss, EnemyData.EnemyLevel.Act2) }
         };
 
         /// <summary>
@@ -442,6 +470,15 @@ namespace SilkAndSong.Helpers.GetLevel
             { "Steel Sentinel Pt2", new QuestData(QuestData.Difficulty.Medium, QuestData.QuestLevel.Act2) },
             { "Mr Mushroom", new QuestData(QuestData.Difficulty.Hard, QuestData.QuestLevel.Act3) },
             { "Destroy Thread Cores", new QuestData(QuestData.Difficulty.Easy, QuestData.QuestLevel.Act3) },
+            { "Bay Crest Pt3", new QuestData(QuestData.Difficulty.Hard, QuestData.QuestLevel.Act2) }, // Sea of Sorrow will be treated as Act 2
+            { "Giant Gull Hunt", new QuestData(QuestData.Difficulty.Medium, QuestData.QuestLevel.Act2) },
+            { "Obtain Lightning Shield", new QuestData(QuestData.Difficulty.Easy, QuestData.QuestLevel.Act2) },
+            { "Bay Gull Eggs", new QuestData(QuestData.Difficulty.Easy, QuestData.QuestLevel.Act2) },
+            { "Bay Donation 1", new QuestData(QuestData.Difficulty.Easy, QuestData.QuestLevel.Act2) },
+            { "Courier Delivery Bay", new QuestData(QuestData.Difficulty.Hard, QuestData.QuestLevel.Act2) },
+            { "Bay Linecaster", new QuestData(QuestData.Difficulty.Easy, QuestData.QuestLevel.Act2) },
+            { "Retrieve Fishing Hooks", new QuestData(QuestData.Difficulty.Easy, QuestData.QuestLevel.Act2) },
+            { "Bay Final Treasure Final", new QuestData(QuestData.Difficulty.Hard, QuestData.QuestLevel.Act2) },
         };
 
         /// <summary>

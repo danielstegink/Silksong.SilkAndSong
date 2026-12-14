@@ -34,7 +34,7 @@ namespace SilkAndSong.Helpers
         {
             // Bind set methods to Config
             xpRequirement = config.Bind("Modifier", "XP Requirement", 20, "XP required to reach level 1");
-            xpMultiplier = config.Bind("Modifier", "XP Multiplier", 1.8f, "How much to increase XP requirement per level");
+            xpMultiplier = config.Bind("Modifier", "XP Multiplier", 2.2f, "How much to increase XP requirement per level");
             maxLevel = config.Bind("Modifier", "Max Level", 100, "The maximum value for the level");
         }
     }

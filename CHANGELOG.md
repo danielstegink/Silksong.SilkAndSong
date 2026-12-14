@@ -1,4 +1,8 @@
 # Changelog
+## 4.0.0
+- Added entries for Sea of Sorrow enemies and Wishes
+- Increased default level-up difficulty
+
 ## 3.3.0
 - Added localisation support for Russian
 
