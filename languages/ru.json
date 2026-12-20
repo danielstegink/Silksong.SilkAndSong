@@ -2,6 +2,7 @@
   "QUEST_TYPE_NAME": "Приключение",
   "QUEST_NAME": "Песнь & Шелк",
   "QUEST_LOC": "Фарлум",
+  "QUEST_DESC": "",
   "QUEST_DESC_1": "Побеждайте врагов и выполняйте Желания для повышения уровня",
   "QUEST_DESC_2": "Текущий уровень: CURRENT_LEVEL",
   "QUEST_DESC_3": "Опыт до следующего уровня: XP_TO_NEXT_LEVEL",

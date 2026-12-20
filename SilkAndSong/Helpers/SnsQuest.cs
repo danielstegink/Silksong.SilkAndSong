@@ -14,7 +14,8 @@ namespace SilkAndSong.Helpers
 
         public SnsQuest() : base("SilkAndSong",
                                     new LocalisedString($"Mods.{SilkAndSong.Id}", "QUEST_NAME"),
-                                    new LocalisedString($"Mods.{SilkAndSong.Id}", "QUEST_LOC"))
+                                    new LocalisedString($"Mods.{SilkAndSong.Id}", "QUEST_LOC"),
+                                    new LocalisedString($"Mods.{SilkAndSong.Id}", "QUEST_DESC"))
         { }
 
         public override string GetDescription()

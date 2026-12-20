@@ -1,4 +1,7 @@
 # Changelog
+## 4.1.0
+- Updated to use latest version of nuget packages
+
 ## 4.0.0
 - Added entries for Sea of Sorrow enemies and Wishes
 - Increased default level-up difficulty

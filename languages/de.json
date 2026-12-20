@@ -2,6 +2,7 @@
 	"QUEST_TYPE_NAME": "Abenteuer",
 	"QUEST_NAME": "Seide und Gesang",
 	"QUEST_LOC": "Pharloom",
+	"QUEST_DESC": "",
 	"QUEST_DESC_1": "Besiege Gegner um dein Level zu erhöhen",
 	"QUEST_DESC_2": "Aktuelles Level: CURRENT_LEVEL",
 	"QUEST_DESC_3": "XP bis zum nächsten Level: XP_TO_NEXT_LEVEL",

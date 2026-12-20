@@ -17,8 +17,8 @@ containsNsfwContent = false
 silksong_modding-BepInExPack_Silksong = "1.0.3"
 silksong_modding-I18N = "1.0.2"
 jakobhellermann-BepInExConfigurationManager = "18.4.1"
-danielstegink-DanielSteginkUtils = "4.1.1"
-danielstegink-WishUtil = "0.1.2"
+danielstegink-DanielSteginkUtils = "5.0.0"
+danielstegink-WishUtil = "1.0.0"
 
 # in most cases you should not change this build block, or the first build.copy block; the dist and tmp directories are used
 # by other build scripts

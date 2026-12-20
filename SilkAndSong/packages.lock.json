@@ -20,12 +20,13 @@
       },
       "DanielSteginkUtils": {
         "type": "Direct",
-        "requested": "[4.1.1, )",
-        "resolved": "4.1.1",
-        "contentHash": "HTqPl4mnirzULJogY0Fx5QvpHMr1LQe2OHkvGBUDdlzPgoV8KuZWxeVR+NQcecMveUZ2Fby0IZRQdNifvzay2w==",
+        "requested": "[5.0.0, )",
+        "resolved": "5.0.0",
+        "contentHash": "8JeKasSNCBmOzhWRTHvWLIrLVDNj1JA2z2vG7R/HSinjwoTmW0B1ZH18DBHzBk+0DyLf7ZyKI+lf386h3ucASQ==",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
           "HarmonyX": "2.9.0",
+          "Silksong.AssetHelper": "1.2.2",
           "UnityEngine.Modules": "6000.0.50",
           "WavLib": "1.1.0"
         }
@@ -55,8 +56,8 @@
       "Silksong.GameLibs": {
         "type": "Direct",
         "requested": "[*-*, )",
-        "resolved": "1.2.0-silksong1.0.30000",
-        "contentHash": "2JPRsmFO5dBwLeIHA3kLlEYtu4BQ0Swdp3E4+J35IQGEujW3npMPot83BvY9wd3N7/Ycy2IfWilWC7fx6Sa3bg=="
+        "resolved": "1.2.0-silksong1.1.33339",
+        "contentHash": "mgoSlRO4Tsd622xwqGG/NapeSpVV+I3Fs2AwGuslqu8otZuUdhqFygrc/eZqRboGnBsM0+ApxqHi5ldT821yIg=="
       },
       "UnityEngine.Modules": {
         "type": "Direct",
@@ -66,16 +67,26 @@
       },
       "WishUtil": {
         "type": "Direct",
-        "requested": "[0.2.0, )",
-        "resolved": "0.2.0",
-        "contentHash": "FnTx6kVHHro+ozrG8VV474GHNg0VCHbBeFkTnH+v4ORjvo0K5n4lyCT68Du6r4aeCiWRypmblRIkc4QpPQTmzw==",
+        "requested": "[1.0.0, )",
+        "resolved": "1.0.0",
+        "contentHash": "tulvlC6n6wA48qWL+ABiH2vy7cbO4rsorlY/c3/s3zgjsA8MBOr9fJNbF5A882cONhgxD7ly1vFC6BiiHhUj0w==",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
           "DanielSteginkUtils": "4.1.1",
           "HarmonyX": "2.9.0",
-          "Silksong.GameLibs": "1.2.0-silksong1.0.29315",
+          "Silksong.GameLibs": "1.2.0-silksong1.1.33339",
           "UnityEngine.Modules": "6000.0.50"
         }
+      },
+      "AssetHelperLib": {
+        "type": "Transitive",
+        "resolved": "0.11.0",
+        "contentHash": "1YIHnp3S+gBLa1NzFTtSmMFA+zT7D0mCgCPqPhVa4pv5CKpJQgSiZPeiRxzMDvDMK0sdGa6O6/Uuh1pPIrBYlw=="
+      },
+      "AssetsTools.NET": {
+        "type": "Transitive",
+        "resolved": "3.0.4",
+        "contentHash": "NqYy5UIucwKwdkpamFTi8lr53hD+V8qQmbHzztQj1v4Pq1G4TjNlpkUWOhktTLBqBm4aPRaAkpFgB+3TDEuomw=="
       },
       "BepInEx.BaseLib": {
         "type": "Transitive",
@@ -96,6 +107,14 @@
         "type": "Transitive",
         "resolved": "0.11.4",
         "contentHash": "IC1h5g0NeJGHIUgzM1P82ld57knhP0IcQfrYITDPXlNpMYGUrsG5TxuaWTjaeqDNQMBDNZkB8L0rBnwsY6JHuQ=="
+      },
+      "MonoDetour": {
+        "type": "Transitive",
+        "resolved": "0.7.10",
+        "contentHash": "st/61d+jjzIN/TfxU8gwTiD9NWhG36yiIRdo3ANcV1bpQhOr/i2WYUJ3j/Omi00+yX+kfwzMu43ygDufELWw/g==",
+        "dependencies": {
+          "MonoMod.RuntimeDetour": "21.12.13.1"
+        }
       },
       "MonoMod.RuntimeDetour": {
         "type": "Transitive",
@@ -124,6 +143,19 @@
           "System.Reflection.Emit.ILGeneration": "4.7.0",
           "System.Reflection.Emit.Lightweight": "4.7.0",
           "System.Reflection.TypeExtensions": "4.7.0"
+        }
+      },
+      "Silksong.AssetHelper": {
+        "type": "Transitive",
+        "resolved": "1.2.2",
+        "contentHash": "qG8T9+AW+d3JkhucDk4pQbsXrUQ91hbEniMhygx7VQ2pyCB+ViVknckf10lHZ7rrFMT3rD9RCB2bF4KdKZeq9Q==",
+        "dependencies": {
+          "AssetHelperLib": "0.11.0",
+          "AssetsTools.NET": "3.0.4",
+          "BepInEx.Core": "5.4.21",
+          "HarmonyX": "2.9.0",
+          "MonoDetour": "0.7.10",
+          "UnityEngine.Modules": "6000.0.50"
         }
       },
       "System.Collections": {
