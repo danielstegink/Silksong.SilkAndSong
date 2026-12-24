@@ -1,4 +1,8 @@
 # Changelog
+## 4.2.0
+- Infrastructure updates
+- Moved icons into an asset bundle
+
 ## 4.1.0
 - Updated to use latest version of nuget packages
 

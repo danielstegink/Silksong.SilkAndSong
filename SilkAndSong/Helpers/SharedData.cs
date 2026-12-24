@@ -1,12 +1,17 @@
 ﻿using DanielSteginkUtils.Utilities;
-using SilkAndSong.Helpers;
 using SilkAndSong.Helpers.GetLevel;
 using System.Diagnostics;
+using UnityEngine;
 
-namespace SilkAndSong
+namespace SilkAndSong.Helpers
 {
     public static class SharedData
     {
+        /// <summary>
+        /// Stores the asset bundle holding the quest icons
+        /// </summary>
+        internal static AssetBundle? iconBundle;
+
         #region Level Tracking
         /// <summary>
         /// Stores the player's current level

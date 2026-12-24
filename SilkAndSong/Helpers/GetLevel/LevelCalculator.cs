@@ -28,9 +28,9 @@ namespace SilkAndSong.Helpers.GetLevel
                 totalXp -= xpRequirement;
                 xpRequirement *= ConfigSettings.xpMultiplier.Value;
             }
+
             //SilkAndSong.instance.Log($"New Level: {level}");
             //SilkAndSong.instance.Log($"XP to next Level: {xpRequirement - totalXp}");
-
             SharedData.XpToNextLevel = (int)(xpRequirement - totalXp);
 
             // Make sure we aren't going over the max level

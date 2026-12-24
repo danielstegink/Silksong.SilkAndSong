@@ -23,10 +23,8 @@
     <!--<DllPath>C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight Silksong\Hollow Knight Silksong_Data\Managed</DllPath>-->
   </PropertyGroup>
   <ItemGroup>
-    <EmbeddedResource Include="Resources\*.png" />
-  </ItemGroup>
-  <ItemGroup>
     <Content Remove="C:\Users\danie\.nuget\packages\wishutil\0.2.0\contentFiles\any\netstandard2.1\en.json" />
+    <Content Remove="C:\Users\danie\.nuget\packages\wishutil\1.0.0\contentFiles\any\netstandard2.1\en.json" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="..\languages\de.json" Link="Deployment\Languages\de.json" />
@@ -85,14 +83,18 @@
       <Binaries Include="$(TargetDir)/$(TargetName).pdb" LocalDir="/" PackDir="/" />
       <Binaries Include="$(ProjectDir)/../languages/*.json" LocalDir="/languages" PackDir="languages" />
       <Binaries Include="$(ProjectDir)/../languages/*.json" PackDir="/plugins/languages/" />
+      <Assets Include="Resources/icons" LocalDir="Resources" PackDir="assets" />
+      <Assets Include="Resources/icons" PackDir="/plugins/assets/" />
     </ItemGroup>
     <PropertyGroup>
       <ThunderstoreDir>$(ProjectDir)/../thunderstore</ThunderstoreDir>
     </PropertyGroup>
     <Copy SourceFiles="@(Binaries)" DestinationFolder="$(SilksongFolder)/BepInEx/plugins/danielstegink-$(AssemblyTitle)/%(Binaries.LocalDir)" Condition="'$(SilksongFolder)' != '' And Exists('$(SilksongFolder)')" />
+    <Copy SourceFiles="@(Assets)" DestinationFolder="$(SilksongFolder)/BepInEx/plugins/danielstegink-$(AssemblyTitle)/%(Assets.LocalDir)" Condition="'$(SilksongFolder)' != '' And Exists('$(SilksongFolder)')" />
     <RemoveDir Directories="$(ThunderstoreDir)/temp;$(ThunderstoreDir)/dist" />
     <MakeDir Directories="$(ThunderstoreDir)/temp" />
     <Copy SourceFiles="@(Binaries)" DestinationFolder="$(ThunderstoreDir)/temp/%(Binaries.PackDir)" />
+    <Copy SourceFiles="@(Assets)" DestinationFolder="$(ThunderstoreDir)/temp/%(Assets.PackDir)" />
     <Exec Command="dotnet tool restore" />
     <Exec Command="dotnet tcli build --config-path &quot;$(ThunderstoreDir)/thunderstore.toml&quot; --package-name &quot;$(AssemblyTitle)&quot; --package-version $(Version)" StandardOutputImportance="High" StandardErrorImportance="High" />
   </Target>

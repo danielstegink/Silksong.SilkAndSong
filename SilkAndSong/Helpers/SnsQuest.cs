@@ -54,17 +54,16 @@ namespace SilkAndSong.Helpers
             LocalisedString name = new LocalisedString($"Mods.{SilkAndSong.Id}", "QUEST_TYPE_NAME");
             Color textColor = new Color(0.928f, 0.311f, 0.311f);
 
-            Assembly assembly = Assembly.GetExecutingAssembly();
-            Sprite? icon = GetSprite.GetLocalSprite($"SilkAndSong.Resources.Icon.png", assembly);
-            Sprite? iconGlow = GetSprite.GetLocalSprite($"SilkAndSong.Resources.Glow.png", assembly);
-            Sprite? iconLarge = GetSprite.GetLocalSprite($"SilkAndSong.Resources.Large.png", assembly);
-            Sprite? iconLargeGlow = GetSprite.GetLocalSprite($"SilkAndSong.Resources.Large_Glow.png", assembly);
-            if (icon == null)
+            if (SharedData.iconBundle != null)
             {
-                throw new System.NullReferenceException("Icon sprite not found");
+                Sprite icon = SharedData.iconBundle.LoadAsset<Sprite>("Icon");
+                Sprite iconGlow = SharedData.iconBundle.LoadAsset<Sprite>("Glow");
+                Sprite iconLarge = SharedData.iconBundle.LoadAsset<Sprite>("Large");
+                Sprite iconLargeGlow = SharedData.iconBundle.LoadAsset<Sprite>("Large_Glow");
+                return GetQuestType.BuildCustomType(name, icon, textColor, iconGlow, iconLarge, iconLargeGlow);
             }
 
-            return GetQuestType.BuildCustomType(name, icon, textColor, iconGlow, iconLarge, iconLargeGlow);
+            return GetQuestType.GetType(QuestTypeEnum.GrandHunt);
         }
     }
 }

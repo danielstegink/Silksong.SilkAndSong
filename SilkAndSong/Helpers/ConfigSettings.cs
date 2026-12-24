@@ -1,9 +1,4 @@
 ﻿using BepInEx.Configuration;
-using System;
-using System.Collections.Generic;
-using System.Text;
-using TeamCherry.Localization;
-using UnityEngine;
 
 namespace SilkAndSong.Helpers
 {

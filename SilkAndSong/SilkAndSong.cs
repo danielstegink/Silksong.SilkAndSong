@@ -1,6 +1,8 @@
 using BepInEx;
 using HarmonyLib;
 using SilkAndSong.Helpers;
+using System.Reflection;
+using UnityEngine;
 
 namespace SilkAndSong;
 
@@ -15,6 +17,11 @@ public partial class SilkAndSong : BaseUnityPlugin
     {
         // Put your initialization logic here
         instance = this;
+
+        // Load asset bundle
+        string localPath = Assembly.GetExecutingAssembly().Location;
+        string parentFolder = new System.IO.FileInfo(localPath).DirectoryName;
+        SharedData.iconBundle = AssetBundle.LoadFromFile(System.IO.Path.Combine(parentFolder, "assets/icons"));
 
         Log($"Plugin {Name} ({Id}) has loaded!");
     }
