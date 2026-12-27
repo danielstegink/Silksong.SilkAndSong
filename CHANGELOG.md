@@ -1,4 +1,7 @@
 # Changelog
+## 4.3.0
+- Added localisation support for Spanish
+
 ## 4.2.0
 - Infrastructure updates
 - Moved icons into an asset bundle

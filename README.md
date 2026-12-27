@@ -71,3 +71,4 @@ So at level 4, Hornet will have:
 - German localisation by the.ant.57
 - French localisation by MistDZX
 - Russian localisation by 1dkwhoam1
+- Spanish localisation by KhalMika

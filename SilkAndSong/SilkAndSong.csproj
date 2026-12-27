@@ -25,12 +25,14 @@
   <ItemGroup>
     <Content Remove="C:\Users\danie\.nuget\packages\wishutil\0.2.0\contentFiles\any\netstandard2.1\en.json" />
     <Content Remove="C:\Users\danie\.nuget\packages\wishutil\1.0.0\contentFiles\any\netstandard2.1\en.json" />
+    <Content Remove="C:\Users\danie\.nuget\packages\wishutil\1.1.1\contentFiles\any\netstandard2.1\en.json" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="..\languages\de.json" Link="Deployment\Languages\de.json" />
     <Content Include="..\languages\en.json" Link="Deployment\Languages\en.json" />
     <Content Include="..\languages\fr.json" Link="Deployment\Languages\fr.json" />
     <Content Include="..\languages\ru.json" Link="Deployment\Languages\ru.json" />
+    <Content Include="..\languages\es.json" Link="Deployment\Languages\es.json" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="BepInEx.Analyzers" Version="1.0.8" PrivateAssets="all" />
@@ -39,7 +41,7 @@
     <PackageReference Include="HarmonyX" Version="2.9.0" />
     <PackageReference Include="Hamunii.BepInEx.AutoPlugin" Version="2.1.0" PrivateAssets="all" />
     <PackageReference Include="Microsoft.Unity.Analyzers" Version="1.28.0" PrivateAssets="all" />
-    <PackageReference Include="WishUtil" Version="1.0.0" />
+    <PackageReference Include="WishUtil" Version="1.1.1" />
   </ItemGroup>
   <ItemGroup>
     <None Include="../README.md" Pack="True" PackagePath="README.md" Link="Deployment\README.md" />

@@ -1,0 +1,14 @@
+{
+	"QUEST_TYPE_NAME": "Aventura",
+	"QUEST_NAME": "Canción y Seda",
+	"QUEST_LOC": "Telalejana",
+	"QUEST_DESC": "",
+	"QUEST_DESC_1": "Derrota a enemigos y completa Deseos para aumentar tu nivel. Los niveles otorgan bonificaciones.",
+	"QUEST_DESC_2": "Nivel: CURRENT_LEVEL",
+	"QUEST_DESC_3": "XP para el siguiente nivel: XP_TO_NEXT_LEVEL",
+	"QUEST_DESC_4": "Bonificaciones",
+	"QUEST_DESC_5": "+NAIL_BONUS% de daño con aguja",
+	"QUEST_DESC_6": "+SPELL_BONUS% de daño de hab. y herramientas",
+	"QUEST_DESC_7": "Cura 1 cada MASK_SECONDS segundos",
+	"QUEST_DESC_8": "Regenera 1 seda cada SILK_SECONDS segundos"
+}
